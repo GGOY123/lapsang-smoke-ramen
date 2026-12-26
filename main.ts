@@ -15,6 +15,14 @@
 // rounds of three shuffled independent scorings: final
 // round 25/25/20, top or tied-top 3/3 among valid entries,
 // beating the saturated anchor set every round.
+// Provenance (submit chain, 26/12/2026): paste-verbatim
+// pairwise vs the saturated miso-butter anchor won both
+// orders, margins 2 and 4; vs the shrimp-shell backup won
+// both orders, margins 2 and 2. At submit-chain start the
+// live field was 1,928 entries, day quota taken 0/5 with
+// the blind-round slot still available, reserve kept.
+// Entry text unchanged by this revision; output stays
+// 197 chars + newline, sha256 0cbfa68534c2cd6b...
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
